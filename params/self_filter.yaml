@@ -1,0 +1,69 @@
+# ============================ filter_improved.yaml ============================
+self_filter:
+  ros__parameters:
+    sensor_frame: "Lidar"
+
+    # For spheres (single scale & padding)
+    default_sphere_scale: 1.0
+    default_sphere_padding: 0.01
+
+    # For boxes (x,y,z scale & padding)
+    default_box_scale: [1.5, 1.5, 1.5]
+    default_box_padding: [0.5, 0.5, 0.5]
+
+    # For cylinders (radial scale, vertical scale, radial padding, vertical padding)
+    default_cylinder_scale: [1.0, 1.0]
+    default_cylinder_padding: [0.01, 0.01]
+
+    # For general(mesh) shapes (single scale & padding)
+    default_scale: 1.0
+    default_padding: 0.01
+
+    keep_organized: false
+    zero_for_removed_points: false
+    invert: false
+    min_sensor_dist: 0.02
+
+    # Link definitions
+    self_see_links:
+      names:
+        - base_link
+        - shoulder_link
+        - upperarm_link
+        - forearm_link
+        - wrist1_link
+        - wrist2_link
+        - wrist3_link
+
+      # Example custom overrides:
+      base_link:
+        scale: 1.0
+        padding: 0.03
+      
+      
+      shoulder_link:
+        scale: 1.0
+        padding: 0.04
+
+      upperarm_link:
+        scale: 1.0
+        padding: 0.06
+
+      forearm_link:
+
+        scale: 1.0
+        padding: 0.05
+
+      wrist1_link:
+        scale: 1.0
+        padding: 0.04
+
+      wrist2_link:
+        scale: 1.0
+        padding: 0.04
+
+      wrist3_link:
+        scale: 1.0
+        padding: 0.05
+
+       
